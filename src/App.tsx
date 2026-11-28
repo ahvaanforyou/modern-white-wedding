@@ -45,14 +45,14 @@ export function App() {
             Together with their families
           </p>
           <h1 className="mt-5 sm:mt-7 text-center font-display text-4xl min-[400px]:text-5xl sm:text-6xl md:text-7xl leading-[1.05] text-ink">
-            Aisha
+            Allu Arjun
             <span className="mx-2.5 sm:mx-3 italic text-gold">&amp;</span>
-            Rayan
+            Sneha Reddy
           </h1>
           <div className="mt-6 sm:mt-8 flex flex-col items-center gap-3 sm:gap-4">
             <Divider />
             <p className="font-sans text-[0.75rem] sm:text-xs tracking-[0.35em] text-ink/85 uppercase">
-              12 · 12 · 2026 — Villa Serena
+              12 · 12 · 2026 — Hyderabad
             </p>
           </div>
         </div>
@@ -154,7 +154,7 @@ export function App() {
         <FloralCorner corner="bottom-left" className="-bottom-5 -left-5 sm:-bottom-14 sm:-left-14" />
         <div className="relative z-10 mx-auto grid max-w-4xl gap-10 text-center sm:gap-12 md:grid-cols-3 md:text-left">
           {[
-            { label: "Where", lines: ["Villa Serena", "18 Olive Grove Road", "Lisbon, Portugal"] },
+            { label: "Where", lines: ["Taj Falaknuma Palace", "Engine Bowli, Fatima Nagar", "Hyderabad, Telangana"] },
             { label: "When", lines: ["Saturday, 12 December 2026", "Ceremony at 16:00", "Carriages at midnight"] },
             { label: "Dress", lines: ["Formal, in soft neutrals", "Garden ground — mind the heels", "Evenings are cool"] },
           ].map((block, i) => (
@@ -202,7 +202,7 @@ export function App() {
             than to have you there.
           </p>
           <p className="mt-8 sm:mt-10 font-sans text-xs tracking-[0.45em] text-muted-foreground uppercase">
-            Aisha &amp; Rayan — 12 December 2026
+            Allu Arjun &amp; Sneha Reddy — 12 December 2026
           </p>
         </Reveal>
       </footer>

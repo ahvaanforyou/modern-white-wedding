@@ -39,10 +39,10 @@ const photos: PhotoItem[] = [
   {
     id: 3,
     src: photo3,
-    title: "Finding Villa Serena",
-    caption: "The afternoon we walked through the olive grove and knew immediately this was our venue.",
-    date: "September 2025",
-    location: "Lisbon, Portugal",
+    title: "Our Heritage Celebration",
+    caption: "The afternoon we walked through the palace gardens and knew immediately this was where we would begin our forever.",
+    date: "September 2026",
+    location: "Hyderabad, India",
     rotation: "-rotate-1 sm:rotate-2",
   },
 ];

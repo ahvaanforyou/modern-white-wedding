@@ -7,18 +7,18 @@ import groom from "@/assets/groom.jpg";
 const people = [
   {
     role: "The Bride",
-    name: "Aisha Rahman",
+    name: "Sneha Reddy",
     image: bride,
-    alt: "Aisha, the bride, in an ivory silk dress by a window",
-    bio: "Architect, early riser and keeper of every handwritten note. Aisha grew up in Porto, learned to bake from her grandmother, and still believes the best conversations happen in kitchens.",
+    alt: "Sneha Reddy, the bride, in an elegant bridal silk attire",
+    bio: "Graceful, compassionate and a visionary educator. Sneha believes in the warmth of tradition, quiet family moments, and celebrating every milestone with love.",
     direction: "left" as const,
   },
   {
     role: "The Groom",
-    name: "Rayan Haddad",
+    name: "Allu Arjun",
     image: groom,
-    alt: "Rayan, the groom, in a charcoal suit with a boutonniere",
-    bio: "Musician by night, stubborn cyclist by morning. Rayan collects vinyl he rarely plays, makes the same pasta every Sunday, and asked the question at that very kitchen table.",
+    alt: "Allu Arjun, the groom, in an ivory and gold sherwani",
+    bio: "Charismatic, devoted and boundless in heart. Arjun cherishes life's deepest connections, timeless artistry, and asked for forever surrounded by the people who matter most.",
     direction: "right" as const,
   },
 ];
