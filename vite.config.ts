@@ -5,6 +5,7 @@ import path from "path";
 
 // Standard production Vite configuration for Modern White Wedding
 export default defineConfig({
+  base: './',
   plugins: [tailwindcss(), react()],
   resolve: {
     alias: {

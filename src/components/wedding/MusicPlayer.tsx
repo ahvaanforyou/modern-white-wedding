@@ -51,7 +51,7 @@ export function MusicPlayer() {
 
         {/* Track Label */}
         <span className="hidden sm:inline-block font-sans text-xs tracking-wider text-ink/90 font-medium">
-          {isPlaying ? "Romantic Waltz" : "Play Music"}
+          {isPlaying ? "Traditional Kalyana BGM" : "Play Music"}
         </span>
 
         {/* Play / Mute Icon */}

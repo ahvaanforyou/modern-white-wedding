@@ -9,11 +9,11 @@ import dinner from "@/assets/event-dinner.jpg";
 import dance from "@/assets/event-dance.jpg";
 
 const events = [
-  { time: "15:30", title: "Welcome & Seating", note: "Find your name, greet the families.", image: welcome },
-  { time: "16:00", title: "The Ceremony", note: "Vows beneath the garden arch.", image: ceremony },
-  { time: "17:00", title: "Cocktail Hour", note: "Toasts, canapés and golden light.", image: cocktail },
-  { time: "18:30", title: "Dinner Is Served", note: "A long table under the candles.", image: dinner },
-  { time: "20:30", title: "First Dance", note: "The floor opens for everyone after.", image: dance },
+  { time: "10:30", title: "Haldi & Welcome", note: "Sacred turmeric blessings, marigold florals and family greetings.", image: welcome },
+  { time: "16:00", title: "Sumuhurtham Ceremony", note: "The sacred vows and pheras beneath the floral mandap.", image: ceremony },
+  { time: "18:30", title: "Sangeet & Cocktails", note: "An evening of ceremonial music, celebratory toasts and laughter.", image: cocktail },
+  { time: "20:00", title: "Royal Grand Banquet", note: "A grand culinary feast with loved ones under candlelit chandeliers.", image: dinner },
+  { time: "21:30", title: "Celebration & Dance", note: "Joyous celebration and dancing with family and friends.", image: dance },
 ];
 
 export function EventCarousel() {
